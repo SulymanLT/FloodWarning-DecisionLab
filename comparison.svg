@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 451" width="860" height="451" role="img">
+<title>Four USGS gauges | Simulated loss per 1,000 gauge-days, two response slots</title>
+<rect width="100%" height="100%" rx="10" fill="#f2f7fa"/>
+<g font-family="Arial, sans-serif" fill="#10304b" font-size="16">
+<text x="22" y="34" font-size="18" font-weight="bold">Four USGS gauges | Simulated loss per 1,000 gauge-days, two response slots</text>
+<text x="22" y="76">Monthly  /  0.10</text>
+<rect x="262" y="60" width="486.000" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="76" text-anchor="end" font-weight="bold">29.61</text>
+<text x="22" y="117">Lag rule  /  0.10</text>
+<rect x="262" y="101" width="284.323" height="21" rx="3" fill="#265487"/>
+<text x="831" y="117" text-anchor="end" font-weight="bold">17.32</text>
+<text x="22" y="158">No action  /  0.10</text>
+<rect x="262" y="142" width="433.447" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="158" text-anchor="end" font-weight="bold">26.41</text>
+<text x="22" y="199">Monthly  /  0.25</text>
+<rect x="262" y="183" width="433.447" height="21" rx="3" fill="#265487"/>
+<text x="831" y="199" text-anchor="end" font-weight="bold">26.41</text>
+<text x="22" y="240">Lag rule  /  0.25</text>
+<rect x="262" y="224" width="351.474" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="240" text-anchor="end" font-weight="bold">21.41</text>
+<text x="22" y="281">No action  /  0.25</text>
+<rect x="262" y="265" width="433.447" height="21" rx="3" fill="#265487"/>
+<text x="831" y="281" text-anchor="end" font-weight="bold">26.41</text>
+<text x="22" y="322">Monthly  /  0.50</text>
+<rect x="262" y="306" width="433.447" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="322" text-anchor="end" font-weight="bold">26.41</text>
+<text x="22" y="363">Lag rule  /  0.50</text>
+<rect x="262" y="347" width="427.833" height="21" rx="3" fill="#265487"/>
+<text x="831" y="363" text-anchor="end" font-weight="bold">26.07</text>
+<text x="22" y="404">No action  /  0.50</text>
+<rect x="262" y="388" width="433.447" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="404" text-anchor="end" font-weight="bold">26.41</text>
+</g></svg>

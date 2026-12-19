@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+out/
+
+.env
+.venv/
+__pycache__/
+*.partial
+*.log
